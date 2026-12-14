@@ -30,7 +30,6 @@
       next
     );
   }
-
   // 1. Native Banner (membutuhkan <div id="container-d86207e5cbde577d780afd702d5752d0"></div> di HTML)
   injectScript(
     "https://bauval.org/21/d86207e5cbde577d780afd702d5752d0",
